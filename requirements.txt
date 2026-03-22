@@ -1,0 +1,8 @@
+numpy>=1.23
+torch>=1.13
+gymnasium>=0.29
+gymnasium[mujoco]>=0.29
+tensorboard>=2.11
+mujoco>=3.0
+scipy>=1.10
+osqp>=0.6

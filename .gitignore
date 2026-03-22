@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.pth
+*.egg-info/
+dist/
+build/
+logs/
+models/
+.DS_Store
+*.cpar
