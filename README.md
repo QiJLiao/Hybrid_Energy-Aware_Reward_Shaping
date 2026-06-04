@@ -1,6 +1,6 @@
 # H-EARS: Hybrid Energy-Aware Reward Shaping
 
-Official implementation of **"Hybrid Energy-Aware Reward Shaping: A Unified Lightweight Physics-Guided Methodology for Policy Optimization"** (Neurocomputing, under review, NEUCOM-D-26-00835).
+Official implementation of **"Hybrid Energy-Aware Reward Shaping: A Unified Lightweight Physics-Guided Methodology for Policy Optimization"** (Accepted by Neurocomputing).
 
 > **Authors:** Qijun Liao, Jue Yang, Yiting Kang, Xinxin Zhao, Yong Zhang, Mingan Zhao  
 > **Affiliation:** University of Science and Technology Beijing; Jiangsu XCMG Construction Machinery Research Institute
